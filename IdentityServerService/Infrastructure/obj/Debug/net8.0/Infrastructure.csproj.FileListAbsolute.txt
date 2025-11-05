@@ -1,0 +1,17 @@
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\bin\Debug\net8.0\Domain.dll
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\bin\Debug\net8.0\Domain.pdb
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+E:\4Explain\E-CommerceDemo\IdentityServerService\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

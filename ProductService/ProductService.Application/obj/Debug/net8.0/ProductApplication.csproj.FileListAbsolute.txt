@@ -1,0 +1,17 @@
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\bin\Debug\net8.0\ProductApplication.deps.json
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\bin\Debug\net8.0\ProductApplication.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\bin\Debug\net8.0\ProductApplication.pdb
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\bin\Debug\net8.0\ProductDomain.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\bin\Debug\net8.0\ProductInfrastructure.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\bin\Debug\net8.0\ProductInfrastructure.pdb
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\bin\Debug\net8.0\ProductDomain.pdb
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\obj\Debug\net8.0\ProductApplication.csproj.AssemblyReference.cache
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\obj\Debug\net8.0\ProductApplication.GeneratedMSBuildEditorConfig.editorconfig
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\obj\Debug\net8.0\ProductApplication.AssemblyInfoInputs.cache
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\obj\Debug\net8.0\ProductApplication.AssemblyInfo.cs
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\obj\Debug\net8.0\ProductApplication.csproj.CoreCompileInputs.cache
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\obj\Debug\net8.0\ProductA.A8227FD1.Up2Date
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\obj\Debug\net8.0\ProductApplication.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\obj\Debug\net8.0\refint\ProductApplication.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\obj\Debug\net8.0\ProductApplication.pdb
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Application\obj\Debug\net8.0\ref\ProductApplication.dll

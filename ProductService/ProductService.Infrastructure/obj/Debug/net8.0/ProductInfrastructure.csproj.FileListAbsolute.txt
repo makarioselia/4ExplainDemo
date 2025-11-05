@@ -1,0 +1,17 @@
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\bin\Debug\net8.0\ProductInfrastructure.deps.json
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\bin\Debug\net8.0\ProductInfrastructure.runtimeconfig.json
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\bin\Debug\net8.0\ProductInfrastructure.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\bin\Debug\net8.0\ProductInfrastructure.pdb
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\bin\Debug\net8.0\ProductDomain.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\bin\Debug\net8.0\ProductDomain.pdb
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\ProductInfrastructure.csproj.AssemblyReference.cache
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\ProductInfrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\ProductInfrastructure.AssemblyInfoInputs.cache
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\ProductInfrastructure.AssemblyInfo.cs
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\ProductInfrastructure.csproj.CoreCompileInputs.cache
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\ProductI.EE54CA17.Up2Date
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\ProductInfrastructure.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\refint\ProductInfrastructure.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\ProductInfrastructure.pdb
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\ProductInfrastructure.genruntimeconfig.cache
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Infrastructure\obj\Debug\net8.0\ref\ProductInfrastructure.dll

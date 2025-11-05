@@ -1,0 +1,2 @@
+obj\Debug\net8.0\GRPCClients/ProductService.cs \
+obj\Debug\net8.0\GRPCClients/ProductServiceGrpc.cs: GRPCClients/ProductService.proto

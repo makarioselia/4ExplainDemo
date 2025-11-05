@@ -1,0 +1,18 @@
+﻿syntax = "proto3";
+option csharp_namespace = "ProductAPI.Proto";
+
+package product;
+
+service ProductGrpcService {
+  rpc GetProductById (GetProductRequest) returns (GetProductResponse);
+}
+
+message GetProductRequest {
+  int32 productId = 1;
+}
+
+message GetProductResponse {
+  int32 productId = 1;
+  string name = 2;
+  double price = 3;
+}

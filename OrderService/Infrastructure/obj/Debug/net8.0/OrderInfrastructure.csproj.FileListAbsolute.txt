@@ -1,0 +1,17 @@
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\bin\Debug\net8.0\OrderInfrastructure.deps.json
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\bin\Debug\net8.0\OrderInfrastructure.runtimeconfig.json
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\bin\Debug\net8.0\OrderInfrastructure.dll
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\bin\Debug\net8.0\OrderInfrastructure.pdb
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\bin\Debug\net8.0\OrderDomain.dll
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\bin\Debug\net8.0\OrderDomain.pdb
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\OrderInfrastructure.csproj.AssemblyReference.cache
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\OrderInfrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\OrderInfrastructure.AssemblyInfoInputs.cache
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\OrderInfrastructure.AssemblyInfo.cs
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\OrderInfrastructure.csproj.CoreCompileInputs.cache
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\OrderInf.CF1B633B.Up2Date
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\OrderInfrastructure.dll
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\refint\OrderInfrastructure.dll
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\OrderInfrastructure.pdb
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\OrderInfrastructure.genruntimeconfig.cache
+E:\4Explain\E-CommerceDemo\OrderService\Infrastructure\obj\Debug\net8.0\ref\OrderInfrastructure.dll

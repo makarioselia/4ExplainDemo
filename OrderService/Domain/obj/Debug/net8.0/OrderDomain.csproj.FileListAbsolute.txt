@@ -1,0 +1,11 @@
+E:\4Explain\E-CommerceDemo\OrderService\Domain\bin\Debug\net8.0\OrderDomain.deps.json
+E:\4Explain\E-CommerceDemo\OrderService\Domain\bin\Debug\net8.0\OrderDomain.dll
+E:\4Explain\E-CommerceDemo\OrderService\Domain\bin\Debug\net8.0\OrderDomain.pdb
+E:\4Explain\E-CommerceDemo\OrderService\Domain\obj\Debug\net8.0\OrderDomain.GeneratedMSBuildEditorConfig.editorconfig
+E:\4Explain\E-CommerceDemo\OrderService\Domain\obj\Debug\net8.0\OrderDomain.AssemblyInfoInputs.cache
+E:\4Explain\E-CommerceDemo\OrderService\Domain\obj\Debug\net8.0\OrderDomain.AssemblyInfo.cs
+E:\4Explain\E-CommerceDemo\OrderService\Domain\obj\Debug\net8.0\OrderDomain.csproj.CoreCompileInputs.cache
+E:\4Explain\E-CommerceDemo\OrderService\Domain\obj\Debug\net8.0\OrderDomain.dll
+E:\4Explain\E-CommerceDemo\OrderService\Domain\obj\Debug\net8.0\refint\OrderDomain.dll
+E:\4Explain\E-CommerceDemo\OrderService\Domain\obj\Debug\net8.0\OrderDomain.pdb
+E:\4Explain\E-CommerceDemo\OrderService\Domain\obj\Debug\net8.0\ref\OrderDomain.dll

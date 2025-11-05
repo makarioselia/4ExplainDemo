@@ -1,0 +1,17 @@
+E:\4Explain\E-CommerceDemo\OrderService\Application\bin\Debug\net8.0\OrderApplication.deps.json
+E:\4Explain\E-CommerceDemo\OrderService\Application\bin\Debug\net8.0\OrderApplication.dll
+E:\4Explain\E-CommerceDemo\OrderService\Application\bin\Debug\net8.0\OrderApplication.pdb
+E:\4Explain\E-CommerceDemo\OrderService\Application\bin\Debug\net8.0\OrderDomain.dll
+E:\4Explain\E-CommerceDemo\OrderService\Application\bin\Debug\net8.0\OrderInfrastructure.dll
+E:\4Explain\E-CommerceDemo\OrderService\Application\bin\Debug\net8.0\OrderDomain.pdb
+E:\4Explain\E-CommerceDemo\OrderService\Application\bin\Debug\net8.0\OrderInfrastructure.pdb
+E:\4Explain\E-CommerceDemo\OrderService\Application\obj\Debug\net8.0\OrderApplication.csproj.AssemblyReference.cache
+E:\4Explain\E-CommerceDemo\OrderService\Application\obj\Debug\net8.0\OrderApplication.GeneratedMSBuildEditorConfig.editorconfig
+E:\4Explain\E-CommerceDemo\OrderService\Application\obj\Debug\net8.0\OrderApplication.AssemblyInfoInputs.cache
+E:\4Explain\E-CommerceDemo\OrderService\Application\obj\Debug\net8.0\OrderApplication.AssemblyInfo.cs
+E:\4Explain\E-CommerceDemo\OrderService\Application\obj\Debug\net8.0\OrderApplication.csproj.CoreCompileInputs.cache
+E:\4Explain\E-CommerceDemo\OrderService\Application\obj\Debug\net8.0\OrderApp.098B6CAE.Up2Date
+E:\4Explain\E-CommerceDemo\OrderService\Application\obj\Debug\net8.0\OrderApplication.dll
+E:\4Explain\E-CommerceDemo\OrderService\Application\obj\Debug\net8.0\refint\OrderApplication.dll
+E:\4Explain\E-CommerceDemo\OrderService\Application\obj\Debug\net8.0\OrderApplication.pdb
+E:\4Explain\E-CommerceDemo\OrderService\Application\obj\Debug\net8.0\ref\OrderApplication.dll

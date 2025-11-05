@@ -1,0 +1,11 @@
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\bin\Debug\net8.0\ProductDomain.deps.json
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\bin\Debug\net8.0\ProductDomain.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\bin\Debug\net8.0\ProductDomain.pdb
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.GeneratedMSBuildEditorConfig.editorconfig
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.AssemblyInfoInputs.cache
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.AssemblyInfo.cs
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.csproj.CoreCompileInputs.cache
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\refint\ProductDomain.dll
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.pdb
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ref\ProductDomain.dll

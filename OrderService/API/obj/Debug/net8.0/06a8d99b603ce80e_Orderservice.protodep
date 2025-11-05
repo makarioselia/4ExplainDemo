@@ -1,0 +1,2 @@
+obj\Debug\net8.0\GrpcServer/Orderservice.cs \
+obj\Debug\net8.0\GrpcServer/OrderserviceGrpc.cs: GrpcServer/Orderservice.proto

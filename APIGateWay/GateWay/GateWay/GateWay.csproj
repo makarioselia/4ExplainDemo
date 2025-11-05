@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- Authentication & API Gateway -->
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.21" />
+		<PackageReference Include="Ocelot" Version="24.0.1" />
+
+		<!-- Swagger -->
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+
+		<!-- gRPC -->
+		<PackageReference Include="Grpc.Net.Client" Version="2.61.0" />
+		<PackageReference Include="Grpc.Net.ClientFactory" Version="2.61.0">
+			<PrivateAssets>all</PrivateAssets>
+		</PackageReference>
+		<PackageReference Include="Google.Protobuf" Version="3.24.0" />
+		<PackageReference Include="Grpc.Tools" Version="2.71.0" />
+
+		<!-- Optional: APM or tracing -->
+		<PackageReference Include="SpanableSkyAPM.Diagnostics.Grpc.Net.Client" Version="2.1.0.5" />
+	</ItemGroup>
+
+	<!-- Proto files for gRPC clients -->
+	<ItemGroup>
+		<Protobuf Include="GRPCClients\OrderService.proto" GrpcServices="Client" />
+		<Protobuf Include="GRPCClients\ProductService.proto" GrpcServices="Client" />
+	</ItemGroup>
+
+</Project>
