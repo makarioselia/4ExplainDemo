@@ -1,6 +1,4 @@
-﻿using ProductDomain;
-
-namespace ProductService.Domain
+﻿namespace ProductService.Domain
 {
     public class Product
     {
@@ -14,8 +12,7 @@ namespace ProductService.Domain
 
         public int StockQuantity { get; set; }
 
-        public int CategoryId { get; set; }
-        public Category? Category { get; set; }
+        public int? CategoryId { get; set; } = 1;
     }
 
 }

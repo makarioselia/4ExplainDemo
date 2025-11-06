@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "E:\\4Explain\\E-CommerceDemo\\OrderService\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B8FCA3A8-1CA0-4928-B132-B51BB134BE98}|API\\OrderAPI.csproj|e:\\4explain\\e-commercedemo\\orderservice\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8FCA3A8-1CA0-4928-B132-B51BB134BE98}|API\\OrderAPI.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B8FCA3A8-1CA0-4928-B132-B51BB134BE98}|API\\OrderAPI.csproj|e:\\4explain\\e-commercedemo\\orderservice\\api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B8FCA3A8-1CA0-4928-B132-B51BB134BE98}|API\\OrderAPI.csproj|solutionrelative:api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B8FCA3A8-1CA0-4928-B132-B51BB134BE98}|API\\OrderAPI.csproj|e:\\4explain\\e-commercedemo\\orderservice\\api\\grpcserver\\ordergrpcserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B8FCA3A8-1CA0-4928-B132-B51BB134BE98}|API\\OrderAPI.csproj|solutionrelative:api\\grpcserver\\ordergrpcserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B8FCA3A8-1CA0-4928-B132-B51BB134BE98}|API\\OrderAPI.csproj|e:\\4explain\\e-commercedemo\\orderservice\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B8FCA3A8-1CA0-4928-B132-B51BB134BE98}|API\\OrderAPI.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B8FCA3A8-1CA0-4928-B132-B51BB134BE98}|API\\OrderAPI.csproj|e:\\4explain\\e-commercedemo\\orderservice\\api\\orderapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Bookmark",
@@ -69,8 +69,12 @@
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "OrdersController.cs",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\OrderService\\API\\Controllers\\OrdersController.cs",
               "RelativeDocumentMoniker": "API\\Controllers\\OrdersController.cs",
@@ -83,13 +87,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\OrderService\\API\\Program.cs",
               "RelativeDocumentMoniker": "API\\Program.cs",
               "ToolTip": "E:\\4Explain\\E-CommerceDemo\\OrderService\\API\\Program.cs",
               "RelativeToolTip": "API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBEAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-05T12:06:31.132Z",
               "EditorCaption": ""
@@ -97,19 +101,18 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "OrderAPI",
+              "Title": "OrderAPI.csproj",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\OrderService\\API\\OrderAPI.csproj",
               "RelativeDocumentMoniker": "API\\OrderAPI.csproj",
               "ToolTip": "E:\\4Explain\\E-CommerceDemo\\OrderService\\API\\OrderAPI.csproj",
               "RelativeToolTip": "API\\OrderAPI.csproj",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-05T12:03:15.44Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T12:03:15.44Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "OrderGrpcServiceImpl.cs",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\OrderService\\API\\GrpcServer\\OrderGrpcServiceImpl.cs",
               "RelativeDocumentMoniker": "API\\GrpcServer\\OrderGrpcServiceImpl.cs",
@@ -117,8 +120,7 @@
               "RelativeToolTip": "API\\GrpcServer\\OrderGrpcServiceImpl.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T11:36:47.238Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T11:36:47.238Z"
             }
           ]
         }

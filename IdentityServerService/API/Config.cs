@@ -14,7 +14,7 @@ public static class Config
     public static IEnumerable<ApiResource> ApiResources =>
     new List<ApiResource>
     {
-        new ApiResource("productapi", "Product Service")
+        new ApiResource("product_api", "ProductService")
         {
             Scopes = { "product.read", "product.write" }
         },

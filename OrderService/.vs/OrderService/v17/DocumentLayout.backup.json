@@ -76,7 +76,7 @@
               "RelativeDocumentMoniker": "API\\Controllers\\OrdersController.cs",
               "ToolTip": "E:\\4Explain\\E-CommerceDemo\\OrderService\\API\\Controllers\\OrdersController.cs",
               "RelativeToolTip": "API\\Controllers\\OrdersController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-05T12:28:00.72Z",
               "EditorCaption": ""
@@ -91,21 +91,19 @@
               "RelativeToolTip": "API\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T12:06:31.132Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T12:06:31.132Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "OrderAPI",
+              "Title": "OrderAPI.csproj",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\OrderService\\API\\OrderAPI.csproj",
               "RelativeDocumentMoniker": "API\\OrderAPI.csproj",
               "ToolTip": "E:\\4Explain\\E-CommerceDemo\\OrderService\\API\\OrderAPI.csproj",
               "RelativeToolTip": "API\\OrderAPI.csproj",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-05T12:03:15.44Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T12:03:15.44Z"
             },
             {
               "$type": "Document",
@@ -117,8 +115,7 @@
               "RelativeToolTip": "API\\GrpcServer\\OrderGrpcServiceImpl.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T11:36:47.238Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T11:36:47.238Z"
             }
           ]
         }

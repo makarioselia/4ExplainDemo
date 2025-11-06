@@ -6,6 +6,8 @@ E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\IdentitySe
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\IdentityServerAPI.runtimeconfig.json
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\IdentityServerAPI.dll
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\IdentityServerAPI.pdb
+E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\AutoMapper.dll
+E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Azure.Core.dll
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Azure.Identity.dll
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Duende.IdentityModel.dll
@@ -15,6 +17,7 @@ E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Duende.Ide
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Duende.IdentityServer.EntityFramework.Storage.dll
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Duende.IdentityServer.Storage.dll
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Humanizer.dll
+E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
@@ -148,6 +151,7 @@ E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\IdentitySe
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\IdentityServerAPI.csproj.CoreCompileInputs.cache
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\IdentityServerAPI.MvcApplicationPartsAssemblyInfo.cs
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\IdentityServerAPI.MvcApplicationPartsAssemblyInfo.cache
+E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\IdentityServerAPI.sourcelink.json
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\rjimswa.dswa.cache.json
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
@@ -163,6 +167,3 @@ E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\refint\Ide
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\IdentityServerAPI.pdb
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\IdentityServerAPI.genruntimeconfig.cache
 E:\4Explain\E-CommerceDemo\IdentityServerService\API\obj\Debug\net8.0\ref\IdentityServerAPI.dll
-E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\AutoMapper.dll
-E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
-E:\4Explain\E-CommerceDemo\IdentityServerService\API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll

@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|solutionrelative:gateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\gateway.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|solutionrelative:gateway\\gateway.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|solutionrelative:gateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|solutionrelative:gateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\grpcclients\\orderservice.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|solutionrelative:gateway\\grpcclients\\orderservice.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\grpcclients\\productservice.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|solutionrelative:gateway\\grpcclients\\productservice.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\grpcclients\\orderservice.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|solutionrelative:gateway\\grpcclients\\orderservice.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\aggregators\\orderaggregator .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -37,10 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\aggregators\\iorderaggregator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|solutionrelative:gateway\\aggregators\\iorderaggregator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|e:\\4explain\\e-commercedemo\\apigateway\\gateway\\gateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{EFD9C1D5-0524-42DD-8F2D-656A11CBA3DE}|GateWay\\GateWay.csproj|solutionrelative:gateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,7 +58,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 14,
+          "SelectedChildIndex": 19,
           "Children": [
             {
               "$type": "Bookmark",
@@ -94,46 +102,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "OrderService.proto",
-              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GRPCClients\\OrderService.proto",
-              "RelativeDocumentMoniker": "GateWay\\GRPCClients\\OrderService.proto",
-              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GRPCClients\\OrderService.proto",
-              "RelativeToolTip": "GateWay\\GRPCClients\\OrderService.proto",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
-              "WhenOpened": "2025-11-05T11:53:42.993Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ProductService.proto",
-              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GRPCClients\\ProductService.proto",
-              "RelativeDocumentMoniker": "GateWay\\GRPCClients\\ProductService.proto",
-              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GRPCClients\\ProductService.proto",
-              "RelativeToolTip": "GateWay\\GRPCClients\\ProductService.proto",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
-              "WhenOpened": "2025-11-05T11:54:15.097Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GateWay",
+              "DocumentIndex": 6,
+              "Title": "GateWay.csproj",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GateWay.csproj",
               "RelativeDocumentMoniker": "GateWay\\GateWay.csproj",
               "ToolTip": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GateWay.csproj",
               "RelativeToolTip": "GateWay\\GateWay.csproj",
               "ViewState": "AgIAABIAAAAAAAAAAAAnwCMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-05T11:49:31.637Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T11:49:31.637Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "OrdersController.cs",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\Controllers\\OrdersController.cs",
               "RelativeDocumentMoniker": "GateWay\\Controllers\\OrdersController.cs",
@@ -141,25 +122,23 @@
               "RelativeToolTip": "GateWay\\Controllers\\OrdersController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T11:48:26.654Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T11:48:26.654Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\Program.cs",
               "RelativeDocumentMoniker": "GateWay\\Program.cs",
               "ToolTip": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\Program.cs",
               "RelativeToolTip": "GateWay\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAC4AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T11:47:39.8Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T11:47:39.8Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "OrderAggregator .cs",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\Aggregators\\OrderAggregator .cs",
               "RelativeDocumentMoniker": "GateWay\\Aggregators\\OrderAggregator .cs",
@@ -167,12 +146,11 @@
               "RelativeToolTip": "GateWay\\Aggregators\\OrderAggregator .cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAqwBcAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T11:47:01.667Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T11:47:01.667Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "IOrderAggregator.cs",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\Aggregators\\IOrderAggregator.cs",
               "RelativeDocumentMoniker": "GateWay\\Aggregators\\IOrderAggregator.cs",
@@ -180,12 +158,11 @@
               "RelativeToolTip": "GateWay\\Aggregators\\IOrderAggregator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T11:46:37.993Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T11:46:37.993Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "OrderItemDto.cs",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\DTOs\\OrderItemDto.cs",
               "RelativeDocumentMoniker": "GateWay\\DTOs\\OrderItemDto.cs",
@@ -193,12 +170,11 @@
               "RelativeToolTip": "GateWay\\DTOs\\OrderItemDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T11:45:52.785Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T11:45:52.785Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "OrderWithProductsDto.cs",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\DTOs\\OrderWithProductsDto.cs",
               "RelativeDocumentMoniker": "GateWay\\DTOs\\OrderWithProductsDto.cs",
@@ -206,12 +182,11 @@
               "RelativeToolTip": "GateWay\\DTOs\\OrderWithProductsDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T11:46:04.141Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T11:46:04.141Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 2,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\appsettings.json",
               "RelativeDocumentMoniker": "GateWay\\appsettings.json",
@@ -220,6 +195,56 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-11-05T11:42:59.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderService.proto",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GRPCClients\\OrderService.proto",
+              "RelativeDocumentMoniker": "GateWay\\GRPCClients\\OrderService.proto",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GRPCClients\\OrderService.proto",
+              "RelativeToolTip": "GateWay\\GRPCClients\\OrderService.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-11-05T11:53:42.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\ocelot.json",
+              "RelativeDocumentMoniker": "GateWay\\ocelot.json",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\ocelot.json",
+              "RelativeToolTip": "GateWay\\ocelot.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T23:09:58.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductService.proto",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GRPCClients\\ProductService.proto",
+              "RelativeDocumentMoniker": "GateWay\\GRPCClients\\ProductService.proto",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GRPCClients\\ProductService.proto",
+              "RelativeToolTip": "GateWay\\GRPCClients\\ProductService.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-11-05T11:54:15.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GateWay.http",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GateWay.http",
+              "RelativeDocumentMoniker": "GateWay\\GateWay.http",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\APIGateWay\\GateWay\\GateWay\\GateWay.http",
+              "RelativeToolTip": "GateWay\\GateWay.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-05T23:14:46.695Z",
               "EditorCaption": ""
             }
           ]

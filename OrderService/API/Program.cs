@@ -18,6 +18,13 @@ namespace API
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
 
+            builder.Services.AddAuthentication("Bearer").AddJwtBearer("Bearer", options =>
+            {
+                options.Authority = "https://localhost:7272";
+                options.RequireHttpsMetadata = false;
+                options.Audience = "OrderAPI";
+            });
+
             // ✅ Add DbContext
             builder.Services.AddDbContext<OrderDbContext>(options =>
                 options.UseSqlServer(builder.Configuration.GetConnectionString("SqlConnection")));

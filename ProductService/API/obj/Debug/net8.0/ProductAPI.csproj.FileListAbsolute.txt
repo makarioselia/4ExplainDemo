@@ -146,6 +146,7 @@ E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\ProductAPI.Assemb
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\ProductAPI.csproj.CoreCompileInputs.cache
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\ProductAPI.MvcApplicationPartsAssemblyInfo.cs
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\ProductAPI.MvcApplicationPartsAssemblyInfo.cache
+E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\ProductAPI.sourcelink.json
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\rjimswa.dswa.cache.json
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
@@ -154,10 +155,11 @@ E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\staticwebassets.b
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\staticwebassets.build.json.cache
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\staticwebassets.development.json
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\ProductAPI.csproj.Up2Date
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\ProductAPI.dll
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\refint\ProductAPI.dll
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\ProductAPI.pdb
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\ProductAPI.genruntimeconfig.cache
 E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\ref\ProductAPI.dll
-E:\4Explain\E-CommerceDemo\ProductService\API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\4Explain\E-CommerceDemo\ProductService\API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll

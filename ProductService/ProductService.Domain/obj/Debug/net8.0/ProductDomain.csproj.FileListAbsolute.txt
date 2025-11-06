@@ -5,6 +5,7 @@ E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0
 E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.AssemblyInfoInputs.cache
 E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.AssemblyInfo.cs
 E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.csproj.CoreCompileInputs.cache
+E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.sourcelink.json
 E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.dll
 E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\refint\ProductDomain.dll
 E:\4Explain\E-CommerceDemo\ProductService\ProductService.Domain\obj\Debug\net8.0\ProductDomain.pdb

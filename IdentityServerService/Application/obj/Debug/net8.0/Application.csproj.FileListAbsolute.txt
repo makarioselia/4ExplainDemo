@@ -8,6 +8,7 @@ E:\4Explain\E-CommerceDemo\IdentityServerService\Application\obj\Debug\net8.0\Ap
 E:\4Explain\E-CommerceDemo\IdentityServerService\Application\obj\Debug\net8.0\Application.AssemblyInfoInputs.cache
 E:\4Explain\E-CommerceDemo\IdentityServerService\Application\obj\Debug\net8.0\Application.AssemblyInfo.cs
 E:\4Explain\E-CommerceDemo\IdentityServerService\Application\obj\Debug\net8.0\Application.csproj.CoreCompileInputs.cache
+E:\4Explain\E-CommerceDemo\IdentityServerService\Application\obj\Debug\net8.0\Application.sourcelink.json
 E:\4Explain\E-CommerceDemo\IdentityServerService\Application\obj\Debug\net8.0\Applicat.44B5EDA2.Up2Date
 E:\4Explain\E-CommerceDemo\IdentityServerService\Application\obj\Debug\net8.0\Application.dll
 E:\4Explain\E-CommerceDemo\IdentityServerService\Application\obj\Debug\net8.0\refint\Application.dll

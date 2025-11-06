@@ -25,6 +25,13 @@ namespace API
             });
 
 
+            builder.Services.AddAuthentication("Bearer").AddJwtBearer("Bearer", options =>
+            {
+                options.Authority = "https://localhost:7272";
+                options.RequireHttpsMetadata = false;
+                options.Audience = "product_api";
+            });
+
 
             builder.Services.AddDbContext<ProductDbContext>(options =>
                 options.UseSqlServer(builder.Configuration.GetConnectionString("SqlConnection")));
@@ -32,7 +39,7 @@ namespace API
 
             builder.Services.AddScoped<IProductRepository, ProductRepository>();
             builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
-            builder.Services.AddScoped<ICategoryRepository, CategoryRepository>();
+            //builder.Services.AddScoped<ICategoryRepository, CategoryRepository>();
 
 
 

@@ -1,7 +1,36 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|e:\\4explain\\e-commercedemo\\identityserverservice\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|e:\\4explain\\e-commercedemo\\identityserverservice\\api\\identityserverapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|solutionrelative:api\\identityserverapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D8058C-EE82-4789-9F41-C7D40D8F6278}|Application\\Application.csproj|e:\\4explain\\e-commercedemo\\identityserverservice\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{57D8058C-EE82-4789-9F41-C7D40D8F6278}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|e:\\4explain\\e-commercedemo\\identityserverservice\\api\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|solutionrelative:api\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|e:\\4explain\\e-commercedemo\\identityserverservice\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|e:\\4explain\\e-commercedemo\\identityserverservice\\api\\tempkey.jwk||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|solutionrelative:api\\tempkey.jwk||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|e:\\4explain\\e-commercedemo\\identityserverservice\\api\\api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{5148D4D8-B592-486D-966F-12F0F83DA903}|API\\IdentityServerAPI.csproj|solutionrelative:api\\api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 14,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,6 +79,97 @@
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IdentityServerAPI",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\IdentityServerAPI.csproj",
+              "RelativeDocumentMoniker": "API\\IdentityServerAPI.csproj",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\IdentityServerAPI.csproj",
+              "RelativeToolTip": "API\\IdentityServerAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-06T00:32:35.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Application",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-06T00:32:34.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Config.cs",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\Config.cs",
+              "RelativeDocumentMoniker": "API\\Config.cs",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\Config.cs",
+              "RelativeToolTip": "API\\Config.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:29:13.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T00:29:11.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:28:51.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "tempkey.jwk",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\tempkey.jwk",
+              "RelativeDocumentMoniker": "API\\tempkey.jwk",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\tempkey.jwk",
+              "RelativeToolTip": "API\\tempkey.jwk",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-06T00:28:47.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "API.http",
+              "DocumentMoniker": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\API.http",
+              "RelativeDocumentMoniker": "API\\API.http",
+              "ToolTip": "E:\\4Explain\\E-CommerceDemo\\IdentityServerService\\API\\API.http",
+              "RelativeToolTip": "API\\API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-06T00:28:38.597Z",
+              "EditorCaption": ""
             }
           ]
         }

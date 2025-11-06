@@ -8,13 +8,13 @@ namespace ProductInfrastructure.Unit
         private readonly ProductDbContext _context;
 
         public IProductRepository Products { get; }
-        public ICategoryRepository Categories { get; }
+        //public ICategoryRepository Categories {get; }
 
-        public UnitOfWork(ProductDbContext context, IProductRepository productRepository, ICategoryRepository categoryRepository)
+        public UnitOfWork(ProductDbContext context, IProductRepository productRepository)
         {
             _context = context;
             Products = productRepository;
-            Categories = categoryRepository;
+
         }
 
         public async Task<int> SaveAsync() => await _context.SaveChangesAsync();
